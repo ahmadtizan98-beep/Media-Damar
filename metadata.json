@@ -1,0 +1,6 @@
+{
+  "name": "Media Damar",
+  "description": "Media pembelajaran interaktif SD, SMP (Kelas 7, 8, 9), SMA, dan Kuliah dengan ringkasan materi, simulasi animasi semua mata pelajaran, kuis 30 PG & 5 Essay, integrasi respon cepat Canva, paket prabayar, dan bantuan CS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
